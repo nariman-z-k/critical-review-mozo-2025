@@ -1,0 +1,11 @@
+
+cff-version: 1.2.0
+message: "If you use this review, please cite it as an independent literature review."
+type: software
+title: "Critical Review of Neural-Augmented Self-Modeling Agents (2025)"
+authors:
+  - family-names: "Zaeim Kohan"
+    given-names: "Nariman"
+    orcid: "https://orcid.org/0000-0002-8508-8851"
+repository-code: "https://github.com/nariman-z-k/critical-review-mozo-2025"
+url: "https://github.com/nariman-z-k/critical-review-mozo-2025"
